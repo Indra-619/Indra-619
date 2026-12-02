@@ -3,12 +3,13 @@
 </div>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7F7F7&center=true&vCenter=true&width=500&lines=Hi,+I'm+Indra+Wahyudi+Effendi;Cloud+%26+DevOps+Engineer;GCP+%7C+AWS+%7C+Terraform+%7C+Jenkins" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7F7F7&center=true&vCenter=true&width=500&lines=Hi,+I'm+Indra+Wahyudi+Effendi;Cloud+%26+DevOps+Engineer;GCP+%7C+Docker+%7C+Terraform+%7C+Jenkins" alt="Typing SVG" />
 </a>
 
 <h3>Indra Wahyudi Effendi</h3>
 <p>Cloud & DevOps Engineer</p>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=githubpages&logoColor=white)](https://indra-619.github.io/Indra-619/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/indra-wahyudi-e)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:indra.wahyudi619@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Indra-619)
@@ -19,28 +20,23 @@
 
 ### 🔭 About Me
 
-I am a **Cloud & DevOps Engineer** transitioning from a 6-year background in Frontend Development. I specialize in bridging the gap between development and operations through automation, infrastructure as code, and robust cloud architecture.
+I am a **Cloud & DevOps Engineer** who moved from frontend development (Vue.js + Vuetify) in early 2025.
 
-- 🌐 **Frontend Foundation:** 6 years building web applications with Vue.js and JavaScript at scale
-- ☁️ **Cloud & DevOps:** Hands-on GCP and AWS infrastructure, Terraform IaC, and Jenkins CI/CD
-- ⚙️ **Backend:** Building and maintaining Go services for high-throughput enterprise platforms
-- 🛠️ **Infrastructure as Code:** Automated environment provisioning with Terraform
+- 🌐 **Frontend Foundation:** Internal HR and employee-service portals with Vue.js and Vuetify
+- ☁️ **Cloud & DevOps:** GCP, Docker, Jenkins CI/CD, Nginx, and Terraform
+- ⚙️ **Backend:** Go services (including Kafka consumers) and PHP API gateways
 
 ---
 
 ### 💼 Work Experience
 
 **SD2 Indomaret** — Cloud & DevOps Engineer (2025 — Sekarang)
-- Provisioning and managing GCP VMs with Terraform for production workloads
-- Building and maintaining CI/CD pipelines with Jenkins — zero manual deployments
-- Managing MongoDB and Redis for enterprise-grade data layer (schema design to query optimization)
-- Migrated backend services from Node.js to Go — achieving **23x performance improvement**
-- Transitioning from 6-year Frontend role into Cloud/DevOps
+- Building and maintaining Jenkins CI/CD pipelines and Docker-based deployments
+- Developing an internal DBA platform (Web DBA), including contributions to its Express.js → Go migration
+- Maintaining PHP API gateways and building Go Kafka consumers
 
 **SD2 Indomaret** — Frontend Developer (2019 — 2025)
-- Developed and maintained multiple internal portals using Vue.js for HR and employee services
-- Built responsive web applications and reusable component libraries
-- Collaborated with cross-functional teams to deliver user-facing features at scale
+- Built internal HR and employee self-service portals with Vue.js and Vuetify
 
 ---
 
@@ -56,10 +52,10 @@ I am a **Cloud & DevOps Engineer** transitioning from a 6-year background in Fro
 
 | Category | Tools & Languages |
 | :--- | :--- |
-| **Languages** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
-| **Cloud & IaC** | ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=flat&logo=terraform&logoColor=white) |
-| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white) |
-| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) |
+| **Languages** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) |
+| **Frontend** | ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white) ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=flat&logo=vuetify&logoColor=white) |
+| **Cloud & DevOps** | ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=google-cloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=flat&logo=terraform&logoColor=white) |
+| **Data & Messaging** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) |
 
 ---
 
